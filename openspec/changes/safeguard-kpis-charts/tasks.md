@@ -1,0 +1,4 @@
+- [x] implement_safe_div: Add `safe_div(n, d)` to `modules/utils.py`.
+- [x] refactor_kpis_safety: Update `app.py` (Marketing & Overview tabs) to use `safe_div` for all percentage/ratio calculations.
+- [x] protect_charts: In `modules/charts.py`, add `if df.empty` checks to return a placeholder figure in `plot_ad_spend_vs_roas`, `plot_campaign_scatter`, `plot_sales_funnel`, etc.
+- [x] verify_preview: Verify the application is running and accessible at localhost:8501.

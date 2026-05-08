@@ -1,0 +1,5 @@
+- [x] config_toml: Update `.streamlit/config.toml` with strict Dark/Neon aesthetic.
+- [x] style_utils: Rewrite `modules/style_utils.py` to enforce neon effects and remove dynamic color overrides.
+- [x] app_logo: Update `app.py` to handle logo display with CSS filters for darkness/contrast.
+- [x] charts_palette: Update `modules/charts.py` to use `plotly_dark` and Neon Palette `["#A855F7", "#22C55E", "#3B82F6"]`.
+- [x] verify_visual: Visually verify the application (Dark Mode, Neon Accents, Logo Visibility).

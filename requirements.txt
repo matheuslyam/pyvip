@@ -1,0 +1,10 @@
+streamlit
+pandas
+plotly
+numpy
+streamlit-option-menu
+PyYAML
+sqlalchemy
+cryptography
+facebook-business
+python-dotenv

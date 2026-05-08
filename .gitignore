@@ -1,0 +1,30 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+.idea/
+.vscode/
+
+# Secrets & keys
+secret.key
+
+# Database
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Debug logs
+debug_output*.txt
+
+# Claude Code tooling
+.agent/
+.claude/settings.local.json
+
+# Python caches
+.mypy_cache/
+.ruff_cache/

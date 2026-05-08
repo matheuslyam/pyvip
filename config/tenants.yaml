@@ -1,0 +1,17 @@
+default:
+  display_name: "Default Tenant"
+  primary_color: "#FF4B4B"  # Streamlit default red
+  secondary_color: "#262730" # Streamlit default dark
+  background_color: "#0E1117"
+  neutral_color: "#FAFAFA"
+  logo_url: ""
+  font_family: "Inter, sans-serif"
+
+demo_client:
+  display_name: "Demo Client"
+  primary_color: "#4A90D9"
+  secondary_color: "#1E2A38"
+  background_color: "#0E1117"
+  neutral_color: "#FAFAFA"
+  logo_url: ""
+  font_family: "Inter, sans-serif"

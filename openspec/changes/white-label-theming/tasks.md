@@ -1,0 +1,9 @@
+- [x] move_logo: Move client logo from root to `assets/`.
+- [x] create_config_yaml: Create `config/tenants.yaml` with default and demo_client tenants.
+- [x] implement_config_manager: Create `modules/config_manager.py` (Singleton) to read `TENANT_ID` and load config.
+- [x] implement_style_utils: Create `modules/style_utils.py` to inject CSS variables for branding.
+- [x] refactor_app_main: Update `app.py` to remove hardcoded branding and initiate `ConfigManager`.
+- [x] refactor_sidebar: Update `app.py` sidebar to display `logo_url` and `display_name` dynamically.
+- [x] update_charts: Modify `modules/charts.py` to accept and use `theme.primary_color`.
+- [x] verify_tenant_config: Create `check_tenant.py` script to validate loaded configuration.
+- [/] verify_ui_visual: Visually verify the dashboard (Primary/Secondary colors, Logo) with `TENANT_ID=demo_client`.
